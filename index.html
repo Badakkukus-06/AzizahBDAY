@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>14 April • Happy 19th Birthday Azizah 🐼✨</title>
+  <style>
+    body { margin: 0; min-height: 100vh; display: flex; justify-content: center; align-items: center; background: linear-gradient(135deg, #ffd6e0, #d4f1f9, #d8f8e1); background-size: 300% 300%; animation: latarGerak 9s ease infinite; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: #37474f; padding: 24px 16px; box-sizing: border-box; overflow-x: hidden; }
+    @keyframes latarGerak { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+    .tombol-musik { position: fixed; top: 14px; right: 14px; background: rgba(255, 255, 255, 0.92); border: 2px solid #f8bbd0; color: #ad1457; padding: 8px 14px; border-radius: 999px; font-size: 12.5px; font-weight: 700; cursor: pointer; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); z-index: 25; display: none; }
+    .layar-amplop { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(10px); border: 3px solid #ffffff; border-radius: 28px; padding: 34px 28px; max-width: 350px; width: 100%; text-align: center; box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08); cursor: pointer; transition: transform 0.3s ease; z-index: 10; }
+    .layar-amplop:hover { transform: translateY(-5px) scale(1.02); }
+    .tag-tanggal-amplop { display: inline-block; background: #fce4ec; color: #ad1457; font-size: 12px; font-weight: 700; padding: 5px 14px; border-radius: 999px; margin-bottom: 12px; }
+    .ikon-amplop { font-size: 68px; display: block; margin-bottom: 10px; animation: goyang 2s infinite; }
+    @keyframes goyang { 0%, 100% { transform: rotate(0deg); } 25% { transform: rotate(-6deg); } 75% { transform: rotate(6deg); } }
+    .kartu-utama { display: none; background: rgba(255, 255, 255, 0.92); backdrop-filter: blur(12px); border: 3px solid #ffffff; border-radius: 30px; padding: 26px 20px; max-width: 440px; width: 100%; text-align: center; box-shadow: 0 18px 40px rgba(0, 0, 0, 0.09); position: relative; z-index: 5; animation: munculHalus 0.6s ease; }
+    @keyframes munculHalus { from { opacity: 0; transform: scale(0.92); } to { opacity: 1; transform: scale(1); } }
+    .stiker-kiri { position: absolute; top: -18px; left: -10px; font-size: 38px; transform: rotate(-12deg); }
+    .stiker-kanan { position: absolute; top: -18px; right: -10px; font-size: 36px; transform: rotate(12deg); }
+    .badge { display: inline-block; background: linear-gradient(90deg, #f8bbd0, #b2ebf2, #c8e6c9); color: #263238; font-size: 12px; font-weight: 700; padding: 6px 16px; border-radius: 999px; margin-bottom: 14px; }
+    .galeri-semua { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 12px; }
+    .item-polaroid { background: #ffffff; padding: 6px 6px 10px; border-radius: 12px; box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08); width: 28%; min-width: 95px; border: 1px solid #f1f8e9; cursor: pointer; transition: transform 0.25s ease; }
+    .item-polaroid:nth-child(odd) { transform: rotate(-2deg); }
+    .item-polaroid:nth-child(even) { transform: rotate(2deg); }
+    .item-polaroid:hover { transform: scale(1.08) rotate(0deg); z-index: 6; }
+    .item-polaroid img { width: 100%; height: 120px; object-fit: cover; object-position: center 20%; border-radius: 8px; display: block; }
+    .foto-lima { object-position: center top !important; }
+    .item-polaroid span { display: block; font-size: 10.5px; font-weight: 700; color: #607d8b; margin-top: 5px; }
+    .modal-bintang { display: none; position: fixed; inset: 0; background: rgba(38, 50, 56, 0.75); backdrop-filter: blur(8px); justify-content: center; align-items: center; z-index: 40; padding: 24px; }
+    .kartu-bintang { background: linear-gradient(145deg, #fff0f5, #f0f9ff, #f1f8e9); padding: 20px 18px 22px; border-radius: 28px; max-width: 340px; width: 100%; text-align: center; box-shadow: 0 22px 55px rgba(244, 143, 177, 0.35); border: 5px double #f48fb1; animation: munculBintang 0.35s ease; position: relative; }
+    @keyframes munculBintang { from { opacity: 0; transform: scale(0.6); } to { opacity: 1; transform: scale(1); } }
+    .hiasan-figura { position: absolute; font-size: 34px; pointer-events: none; }
+    .hiasan-kiri-atas { top: -18px; left: -14px; }
+    .hiasan-kanan-atas { top: -18px; right: -14px; }
+    .hiasan-kiri-bawah { bottom: -16px; left: -12px; }
+    .hiasan-kanan-bawah { bottom: -16px; right: -12px; }
+    .bingkai-dalam { background: #ffffff; padding: 10px; border-radius: 20px; border: 2px dashed #80deea; }
+    .bingkai-dalam img { width: 100%; max-height: 340px; object-fit: contain; border-radius: 14px; display: block; background: #fafafa; }
+    .label-bintang { display: inline-block; background: linear-gradient(90deg, #f8bbd0, #b2ebf2); color: #880e4f; font-size: 12px; font-weight: 700; padding: 5px 14px; border-radius: 999px; margin-bottom: 12px; }
+    .caption-bintang { font-size: 15px; font-weight: 700; color: #37474f; margin: 14px 0; }
+    .btn-tutup-bintang { background: #80cbc4; color: #004d40; border: none; padding: 9px 22px; border-radius: 999px; font-weight: 700; font-size: 13px; cursor: pointer; }
+    .garis-batas { border: none; border-top: 1.5px dashed #cfd8dc; margin: 12px 0; }
+    h1 { font-size: 22px; margin: 4px 0 8px; color: #263238; }
+    p { font-size: 14px; line-height: 1.65; color: #546e7a; margin: 8px 0; }
+    .slide-konten { animation: munculHalus 0.45s ease; }
+    .kotak-wish { background: #e0f7fa66; border: 1.5px solid #b2ebf2; border-radius: 16px; padding: 12px; margin: 12px 0; }
+    .kotak-wish label { display: block; font-size: 12.5px; font-weight: 700; color: #006064; margin-bottom: 6px; }
+    .input-wish { width: 90%; padding: 9px 12px; border: 1.5px solid #80deea; border-radius: 12px; font-size: 13.5px; text-align: center; outline: none; background: #ffffff; }
+    .area-kue { background: linear-gradient(180deg, #fff0f5, #fce4ec); border: 2px dashed #f48fb1; border-radius: 24px; padding: 20px 14px; margin: 14px 0; cursor: pointer; }
+    .visual-kue { font-size: 96px; line-height: 1.02; margin: 4px 0 10px; }
+    .api-lilin { display: inline-block; font-size: 56px; animation: kedipApi 0.6s infinite alternate; }
+    @keyframes kedipApi { from { transform: scale(1); } to { transform: scale(1.22); } }
+    .status-lilin { font-size: 13.5px; font-weight: 700; color: #ad1457; }
+    .teks-wish-tersimpan { font-size: 13px; font-style: italic; color: #00796b; margin-top: 8px; font-weight: 600; }
+    .kartu-doa { background: linear-gradient(135deg, #fce4ec66, #e0f7fa66, #e8f5e966); border: 1.5px solid #f8bbd0; border-radius: 20px; padding: 18px 16px; margin: 12px 0; }
+    .btn-lanjut { display: none; margin: 14px auto 0; background: #80deea; color: #006064; border: none; padding: 11px 24px; border-radius: 999px; font-size: 13.5px; font-weight: 700; cursor: pointer; }
+    .btn-lanjut-selalu { display: inline-block; margin: 14px auto 0; background: #a5d6a7; color: #1b5e20; border: none; padding: 11px 24px; border-radius: 999px; font-size: 13.5px; font-weight: 700; cursor: pointer; }
+    .grup-tombol { margin-top: 16px; display: flex; justify-content: center; gap: 12px; min-height: 44px; }
+    .btn-aksi { padding: 10px 18px; border: none; border-radius: 14px; font-size: 14px; font-weight: 700; cursor: pointer; transition: transform 0.2s; }
+    #tombolMau { background: #a5d6a7; color: #1b5e20; }
+    #tombolNolak { background: #f8bbd0; color: #880e4f; }
+    #pesanAkhir { margin-top: 14px; font-weight: 700; color: #00796b; font-size: 14px; }
+    /* BALON, LOPE-LOPE & STIKER TANGGAL TERBANG */
+    .balon { position: fixed; bottom: -100px; cursor: pointer; user-select: none; z-index: 2; animation: terbangBalon linear forwards; }
+    .stiker-tanggal-terbang { background: rgba(255, 255, 255, 0.9); border: 2px solid #f8bbd0; color: #ad1457; font-size: 14px !important; font-weight: 800; padding: 6px 14px; border-radius: 999px; box-shadow: 0 4px 12px rgba(244, 143, 177, 0.25); white-space: nowrap; }
+    @keyframes terbangBalon { to { transform: translateY(-120vh) rotate(10deg); } }
+    .teks-letupan { position: fixed; background: rgba(255, 255, 255, 0.95); color: #00695c; font-size: 12.5px; font-weight: 700; padding: 6px 12px; border-radius: 12px; pointer-events: none; z-index: 25; animation: hilangPelan 1.4s forwards; }
+    @keyframes hilangPelan { 0% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; transform: translateY(-30px); } }
+    .confetti { position: fixed; top: -40px; font-size: 24px; animation: jatuhDeras linear forwards; z-index: 3; pointer-events: none; }
+    @keyframes jatuhDeras { 0% { transform: translateY(0) rotate(0deg); opacity: 1; } 100% { transform: translateY(115vh) rotate(720deg); opacity: 0; } }
+  </style>
+</head>
+<body>
+  <audio id="audioLagu" loop><source src="laguu.mp3" type="audio/mpeg" /></audio>
+  <button class="tombol-musik" id="btnMusik">⏸️ Jeda Lagu</button>
+
+  <div class="layar-amplop" id="layarAmplop">
+    <span class="tag-tanggal-amplop">📅 Edisi Spesial 14 April</span>
+    <span class="ikon-amplop">💌</span>
+    <h2 style="margin: 0 0 8px; color: #263238;">Ada Surat Buat Azizah!</h2>
+    <p style="margin: 0; font-size: 14px;">Klik amplopnya buat buka kejutan 🐼✨</p>
+  </div>
+
+  <div class="modal-bintang" id="modalBintang">
+    <div class="kartu-bintang">
+      <span class="hiasan-figura hiasan-kiri-atas">🎀</span>
+      <span class="hiasan-figura hiasan-kanan-atas">🌸</span>
+      <span class="hiasan-figura hiasan-kiri-bawah">🐼</span>
+      <span class="hiasan-figura hiasan-kanan-bawah">✨</span>
+      <span class="label-bintang">⭐ Bintang Utama 14 April ⭐</span>
+      <div class="bingkai-dalam"><img id="fotoBintang" src="" alt="Foto Bintang Utama" /></div>
+      <div class="caption-bintang" id="captionBintang"></div>
+      <button class="btn-tutup-bintang" id="btnTutupBintang">Tutup Foto ✨</button>
+    </div>
+  </div>
+
+  <div class="kartu-utama" id="kartuUtama">
+    <span class="stiker-kiri">🐼</span>
+    <span class="stiker-kanan">🎈</span>
+    <span class="badge">🗓️ 14 April • Happy 19th Level Up Day 🌸</span>
+
+    <div class="galeri-semua">
+      <div class="item-polaroid" data-caption="Mode gemas maksimal ✨"><img src="foto1.jpeg" alt="Foto 1" /><span>Cute ✨</span></div>
+      <div class="item-polaroid" data-caption="Manisnya kebangetan 🐼"><img src="foto2.jpeg" alt="Foto 2" /><span>Sweet 🐼</span></div>
+      <div class="item-polaroid" data-caption="Vibes anak 19 tahun 🌸"><img src="foto3.jpeg" alt="Foto 3" /><span>Vibes 🌸</span></div>
+      <div class="item-polaroid" data-caption="Partner random terbaik 💖"><img src="foto4.jpeg" alt="Foto 4" /><span>Bestie 💖</span></div>
+      <div class="item-polaroid" data-caption="Main character 14 April! 🥳"><img src="foto5.jpeg" alt="Foto 5" class="foto-lima" /><span>19th! 🥳</span></div>
+    </div>
+    <p style="font-size: 11.5px; color: #00897b; font-weight: 700; margin: 0 0 8px;">👆 Klik salah satu foto buat liat versi besarnya!</p>
+
+    <hr class="garis-batas" />
+
+    <div class="slide-konten" id="slideLilin">
+      <h1>Make a Wish & Tiup Lilin! 🎂</h1>
+      <div class="kotak-wish" id="kotakWish">
+        <label for="inputWish">✨ Tulis 1 harapan terbaikmu di umur 19 sebelum tiup lilin:</label>
+        <input type="text" id="inputWish" class="input-wish" placeholder="Ketik harapanmu di sini..." />
+      </div>
+      <div class="area-kue" id="areaKue">
+        <div class="visual-kue"><span id="apiLilin" class="api-lilin">🕯️</span><br />🎂</div>
+        <div class="status-lilin" id="statusLilin">Klik kuenya buat tiup lilinnya! ✨</div>
+        <div class="teks-wish-tersimpan" id="teksWishTersimpan"></div>
+      </div>
+      <button class="btn-lanjut" id="btnKeDoa">Lanjut Baca Ucapan & Doa ➡️</button>
+    </div>
+
+    <div class="slide-konten" id="slideDoa" style="display: none;">
+      <h1>HBD ke-19, Azizah! 🐼💖</h1>
+      <div class="kartu-doa">
+        <p style="margin: 0; color: #37474f;">Selamat tanggal <strong>14 April</strong> dan selamat resmi menginjak usia <strong>19 tahun</strong>! Semoga di babak baru ini kamu makin sehat, makin glowing, dilancarkan semua urusan dan rezekinya, dijauhkan dari overthinking, dan tetap sabar menghadapi kelakuanku yang kadang random. Semoga semua doa baikmu tahun ini satu per satu dikabulin! ✨🌸</p>
+      </div>
+      <button class="btn-lanjut-selalu" id="btnKeTraktir">Lanjut ke Bagian Terakhir ➡️</button>
+    </div>
+
+    <div class="slide-konten" id="slideTraktir" style="display: none;">
+      <h1>Misi Wajib Umur 19 🍜</h1>
+      <p>Semua doa baik udah diaminkan, lilin juga udah ditiup. Sekarang tinggal satu pertanyaan paling penting hari ini:</p>
+      <p><strong>Umur boleh nambah, jatah traktiran tetap jalan kan, Azizah?</strong></p>
+      <div class="grup-tombol">
+        <button class="btn-aksi" id="tombolMau">Gas, Traktir! 🍜</button>
+        <button class="btn-aksi" id="tombolNolak">Nggak Ah 🏃‍♀️</button>
+      </div>
+      <div id="pesanAkhir"></div>
+    </div>
+
+    <p style="font-size: 11.5px; color: #90a4ae; margin-top: 14px;">💡 Tips: Klik balon atau stiker 14 April di pinggir layar buat kejutan doa!</p>
+  </div>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const audio = document.getElementById("audioLagu");
+      const btnMusik = document.getElementById("btnMusik");
+      const layarAmplop = document.getElementById("layarAmplop");
+      const kartuUtama = document.getElementById("kartuUtama");
+      let sedangPutar = false;
+
+      layarAmplop.addEventListener("click", function () {
+        layarAmplop.style.display = "none";
+        kartuUtama.style.display = "block";
+        btnMusik.style.display = "block";
+        audio.play().then(() => { sedangPutar = true; btnMusik.textContent = "⏸️ Jeda Lagu"; }).catch(() => { sedangPutar = false; btnMusik.textContent = "🎵 Putar Lagu"; });
+        for (let i = 0; i < 18; i++) { setTimeout(buatBalon, i * 250); }
+        setInterval(buatBalon, 1600);
+      });
+
+      btnMusik.addEventListener("click", function () {
+        if (sedangPutar) { audio.pause(); btnMusik.textContent = "🎵 Putar Lagu"; }
+        else { audio.play(); btnMusik.textContent = "⏸️ Jeda Lagu"; }
+        sedangPutar = !sedangPutar;
+      });
+
+      const modalBintang = document.getElementById("modalBintang");
+      const fotoBintang = document.getElementById("fotoBintang");
+      const captionBintang = document.getElementById("captionBintang");
+
+      document.querySelectorAll(".item-polaroid").forEach((kartuFoto) => {
+        kartuFoto.addEventListener("click", function () {
+          fotoBintang.src = kartuFoto.querySelector("img").src;
+          captionBintang.textContent = kartuFoto.getAttribute("data-caption");
+          modalBintang.style.display = "flex";
+        });
+      });
+
+      document.getElementById("btnTutupBintang").addEventListener("click", () => modalBintang.style.display = "none");
+      modalBintang.addEventListener("click", (e) => { if (e.target === modalBintang) modalBintang.style.display = "none"; });
+
+      let lilinMati = false;
+      document.getElementById("areaKue").addEventListener("click", function () {
+        if (!lilinMati) {
+          const isiWish = document.getElementById("inputWish").value.trim();
+          document.getElementById("apiLilin").textContent = "💨";
+          document.getElementById("apiLilin").classList.remove("api-lilin");
+          document.getElementById("statusLilin").textContent = "Yeay! Lilin sudah ditiup, amin paling kenceng! 🎉";
+          if (isiWish !== "") { document.getElementById("teksWishTersimpan").textContent = "“" + isiWish + "” 🤲✨"; }
+          document.getElementById("kotakWish").style.display = "none";
+          document.getElementById("btnKeDoa").style.display = "inline-block";
+          buatHujanConfetti();
+          lilinMati = true;
+        }
+      });
+
+      document.getElementById("btnKeDoa").addEventListener("click", () => {
+        document.getElementById("slideLilin").style.display = "none";
+        document.getElementById("slideDoa").style.display = "block";
+      });
+
+      document.getElementById("btnKeTraktir").addEventListener("click", () => {
+        document.getElementById("slideDoa").style.display = "none";
+        document.getElementById("slideTraktir").style.display = "block";
+      });
+
+      const doaBalon = ["Makin glowing! ✨", "Dompet tebel terus! 💸", "Sehat selalu! 🐼", "Anti overthinking! 🌸", "Bahagia terus ya! 💖", "Spesial 14 April! 🎉"];
+      function buatBalon() {
+        const balon = document.createElement("div");
+        balon.classList.add("balon");
+        const jenisBalon = ["🎈", "🩷", "🩵", "💚", "💛", "💜", "14 April ✨", "14.04 🎂"];
+        const pilihan = jenisBalon[Math.floor(Math.random() * jenisBalon.length)];
+        balon.textContent = pilihan;
+        if (pilihan.includes("14")) {
+          balon.classList.add("stiker-tanggal-terbang");
+        } else {
+          balon.style.fontSize = (Math.random() * 20 + 52) + "px";
+        }
+        balon.style.left = Math.random() * 88 + 2 + "vw";
+        balon.style.animationDuration = (Math.random() * 4 + 10) + "s";
+        balon.addEventListener("click", (e) => {
+          const teks = document.createElement("div");
+          teks.classList.add("teks-letupan");
+          teks.textContent = "💥 " + doaBalon[Math.floor(Math.random() * doaBalon.length)];
+          teks.style.left = e.clientX + "px";
+          teks.style.top = e.clientY + "px";
+          document.body.appendChild(teks);
+          balon.remove();
+          setTimeout(() => teks.remove(), 1400);
+        });
+        document.body.appendChild(balon);
+        setTimeout(() => { if (balon.parentNode) balon.remove(); }, 14500);
+      }
+
+      const tombolMau = document.getElementById("tombolMau");
+      const tombolNolak = document.getElementById("tombolNolak");
+      const pesanAkhir = document.getElementById("pesanAkhir");
+
+      function pindahTombol() {
+        const acakX = Math.floor(Math.random() * 150) - 75;
+        const acakY = Math.floor(Math.random() * 150) - 75;
+        tombolNolak.style.transform = `translate(${acakX}px, ${acakY}px)`;
+      }
+
+      tombolNolak.addEventListener("mouseover", pindahTombol);
+      tombolNolak.addEventListener("click", pindahTombol);
+
+      tombolMau.addEventListener("click", () => {
+        pesanAkhir.textContent = "Asikkk! Screenshot layar ini sebagai bukti sah traktiran 14 April ya, Azizah! 🥳💖";
+        tombolNolak.style.display = "none";
+        buatHujanConfetti();
+      });
+
+      function buatHujanConfetti() {
+        const daftarEmoji = ["🎉", "🎊", "✨", "🎂", "🐼", "🌸", "💖", "⭐", "🎀", "🎈"];
+        for (let i = 0; i < 75; i++) {
+          setTimeout(() => {
+            const elemen = document.createElement("div");
+            elemen.classList.add("confetti");
+            elemen.textContent = daftarEmoji[Math.floor(Math.random() * daftarEmoji.length)];
+            elemen.style.left = Math.random() * 98 + "vw";
+            elemen.style.fontSize = (Math.random() * 12 + 18) + "px";
+            elemen.style.animationDuration = (Math.random() * 2 + 2.5) + "s";
+            document.body.appendChild(elemen);
+            setTimeout(() => elemen.remove(), 5000);
+          }, i * 35);
+        }
+      }
+    });
+  </script>
+</body>
+</html>
